@@ -178,7 +178,7 @@ cat > "${BUILD_PROJECT}/package.json" <<EOF
     "node-pty": "${NP_VERSION}"
   },
   "devDependencies": {
-    "@electron/rebuild": "3.7.2"
+    "@electron/rebuild": "4.0.3"
   }
 }
 EOF
