@@ -1,5 +1,9 @@
 # Codex App for Mac Intel (Unofficial)
 
+**UPDATE: 22 April 2026 - we have official Mac Intel now** - [https://developers.openai.com/codex/app](https://developers.openai.com/codex/app)
+
+thanks for support!
+
 Minimal helper repo to rebuild the official `Codex.dmg` into an Intel-compatible macOS app image.
 
 This is an unofficial adaptation approach, similar in spirit to the Linux community port:  
